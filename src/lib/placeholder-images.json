@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A high-quality image of a modern construction site or architectural building.",
+      "imageUrl": "https://images.unsplash.com/photo-1673978483087-1c3140d241aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb25zdHJ1Y3Rpb24lMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzY0MzI4OTU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "construction architecture"
+    },
+    {
+      "id": "service-design",
+      "description": "Image representing design and planning, like blueprints or an architect at work.",
+      "imageUrl": "https://images.unsplash.com/photo-1721244653757-b76cc4679dfb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxibHVlcHJpbnQlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzY0MzEwNzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blueprint architecture"
+    },
+    {
+      "id": "service-residential",
+      "description": "Image of a modern residential house under construction.",
+      "imageUrl": "https://images.unsplash.com/photo-1593623671668-2964bc9bde85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aG91c2UlMjBjb25zdHJ1Y3Rpb258ZW58MHx8fHwxNzY0MzYxMjc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "house construction"
+    },
+    {
+      "id": "service-remodeling",
+      "description": "Image showing a kitchen or bathroom remodeling project.",
+      "imageUrl": "https://images.unsplash.com/photo-1591924450983-b8f7587ea332?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxraXRjaGVuJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY0MjYxNDQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kitchen interior"
+    },
+    {
+      "id": "service-maintenance",
+      "description": "Image of a person doing general maintenance work on a building.",
+      "imageUrl": "https://images.unsplash.com/photo-1761428259055-f9d794c16c81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b3JrZXIlMjBtYWludGVuYW5jZXxlbnwwfHx8fDE3NjQzNjEyNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "worker maintenance"
+    }
+  ]
 }
