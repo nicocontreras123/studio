@@ -1,7 +1,8 @@
 import Link from 'next/link';
-import { Building2, Menu } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import Image from 'next/image';
 
 const navLinks = [
   { href: '#services', label: 'Servicios' },
@@ -14,16 +15,17 @@ const navLinks = [
 export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-16 items-center">
+      <div className="container flex h-20 items-center">
         <div className="mr-auto flex items-center gap-2">
           <Link href="/" className="flex items-center gap-2" aria-label="DCONPARDO Constructora Home">
-            <Building2 className="h-7 w-7 text-primary" />
-            <span className="text-xl font-black tracking-tight text-primary">
-              DCONPARDO{' '}
-              <span className="hidden font-light text-foreground sm:inline">
-                Constructora
-              </span>
-            </span>
+             <Image
+              src="https://storage.googleapis.com/monorepo-source-images/dconpardo-logo.png"
+              alt="DCONPARDO Constructora Logo"
+              width={200}
+              height={48}
+              priority
+              className="h-12 w-auto"
+            />
           </Link>
         </div>
         <nav className="hidden items-center gap-6 md:flex">
@@ -44,8 +46,13 @@ export function Header() {
             <SheetContent side="right">
               <div className="grid gap-6 p-6">
                  <Link href="/" className="flex items-center gap-2" aria-label="DCONPARDO Constructora Home">
-                    <Building2 className="h-7 w-7 text-primary" />
-                    <span className="text-xl font-black tracking-tight text-primary">DCONPARDO</span>
+                     <Image
+                      src="https://storage.googleapis.com/monorepo-source-images/dconpardo-logo.png"
+                      alt="DCONPARDO Constructora Logo"
+                      width={160}
+                      height={38}
+                      className="h-10 w-auto"
+                    />
                   </Link>
                 <nav className="grid gap-4">
                   {navLinks.map(link => (
