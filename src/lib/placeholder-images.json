@@ -3,32 +3,50 @@
     {
       "id": "hero-background",
       "description": "A high-quality image of a modern construction site or architectural building.",
-      "imageUrl": "https://images.unsplash.com/photo-1673978483087-1c3140d241aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb25zdHJ1Y3Rpb24lMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzY0MzI4OTU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "construction architecture"
+      "imageUrl": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb25zdHJ1Y3Rpb258ZW58MHx8fHwxNzY0NDQ0Njg3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "construction team"
     },
     {
-      "id": "service-design",
-      "description": "Image representing design and planning, like blueprints or an architect at work.",
-      "imageUrl": "https://images.unsplash.com/photo-1721244653757-b76cc4679dfb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxibHVlcHJpbnQlMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzY0MzEwNzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "blueprint architecture"
+      "id": "service-b2b",
+      "description": "Image representing a large scale construction project for B2B or government.",
+      "imageUrl": "https://images.unsplash.com/photo-1519756301029-33a5b040ba2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoZWF2eSUyMGNvbnN0cnVjdGlvbnxlbnwwfHx8fDE3NjQ0NDQ5NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "heavy construction"
+    },
+    {
+      "id": "service-retail",
+      "description": "Image of a modern retail store interior, showing custom furniture.",
+      "imageUrl": "https://images.unsplash.com/photo-1556742212-5b321f3c261b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZXRhaWwlMjBzdG9yZXxlbnwwfHx8fDE3NjQ0NDQ4ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "retail store"
     },
     {
       "id": "service-residential",
-      "description": "Image of a modern residential house under construction.",
-      "imageUrl": "https://images.unsplash.com/photo-1593623671668-2964bc9bde85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aG91c2UlMjBjb25zdHJ1Y3Rpb258ZW58MHx8fHwxNzY0MzYxMjc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "house construction"
+      "description": "Image showing a stylish kitchen or home interior remodel.",
+      "imageUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxob21lJTIwcmVtb2RlbGluZ3xlbnwwfHx8fDE3NjQ0NDQ4MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "home remodeling"
     },
     {
-      "id": "service-remodeling",
-      "description": "Image showing a kitchen or bathroom remodeling project.",
-      "imageUrl": "https://images.unsplash.com/photo-1591924450983-b8f7587ea332?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxraXRjaGVuJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzY0MjYxNDQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "kitchen interior"
+      "id": "project-1",
+      "description": "Image of a finished commercial building exterior.",
+      "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb21tZXJjaWFsJTIwYnVpbGRpbmd8ZW58MHx8fHwxNzY0MjczNDgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "commercial building"
     },
     {
-      "id": "service-maintenance",
-      "description": "Image of a person doing general maintenance work on a building.",
-      "imageUrl": "https://images.unsplash.com/photo-1761428259055-f9d794c16c81?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3b3JrZXIlMjBtYWludGVuYW5jZXxlbnwwfHx8fDE3NjQzNjEyNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "worker maintenance"
+      "id": "project-2",
+      "description": "Image of a custom retail furniture installation.",
+      "imageUrl": "https://images.unsplash.com/photo-1760611656148-063d3b9a8dbc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cmV0YWlsJTIwZnVybml0dXJlfGVufDB8fHx8MTc2NDM2MTg1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "retail furniture"
+    },
+    {
+      "id": "project-3",
+      "description": "Image of a completed house extension.",
+      "imageUrl": "https://images.unsplash.com/photo-1593012671976-1422185230fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxob3VzZSUyMGV4dGVuc2lvbnxlbnwwfHx8fDE3NjQzNjE4NTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "house extension"
+    },
+    {
+      "id": "mantenimiento-hero",
+      "description": "Professional worker performing maintenance on a commercial building.",
+      "imageUrl": "https://images.unsplash.com/photo-1581092916376-22a469a716c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxidWlsZGluZyUyMG1haW50ZW5hbmNlfGVufDB8fHx8MTc2NDQ0NTAwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "building maintenance"
     }
   ]
 }

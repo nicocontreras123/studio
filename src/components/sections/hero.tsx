@@ -21,17 +21,17 @@ export function Hero() {
       <div className="absolute inset-0 bg-black/60" aria-hidden="true" />
       <div className="container relative z-10 flex h-full flex-col items-center justify-center text-center">
         <h1 className="mb-4 text-4xl font-black leading-tight md:text-6xl lg:text-7xl">
-          Construyendo <span className="text-primary">Futuros</span> Sólidos
+          Soluciones <span className="text-primary">Confiables</span> para Cada Proyecto
         </h1>
         <p className="max-w-3xl text-lg text-primary-foreground/80 md:text-xl">
-          Soluciones integrales en diseño, construcción y mantenimiento. Calidad y compromiso en cada proyecto.
+          Construcción, remodelación y mantenimiento para empresas, gobierno y particulares. Calidad y compromiso que construyen confianza.
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-4">
           <Button size="lg" asChild>
             <Link href="#contact">Solicitar Cotización</Link>
           </Button>
           <Button size="lg" variant="outline" asChild className="border-white text-white hover:bg-white hover:text-accent">
-            <Link href="#services">Nuestros Servicios</Link>
+            <Link href="/mantenimiento">Planes de Mantenimiento</Link>
           </Button>
         </div>
       </div>
